@@ -1,0 +1,20 @@
+h1{
+    font-size: 50px;
+    color:#8a2be2;
+}
+h2{
+    font-size: 70px;
+    color:green;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color:darkmagenta;
+    border: black  2px solid;
+    display: flex;
+}
+div{
+    height:100px;
+    width: 100px;
+    background-color: yellowgreen;
+}
